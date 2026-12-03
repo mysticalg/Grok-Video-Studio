@@ -316,3 +316,5 @@ You can set env vars first, or enter them directly in the UI.
 - Buy Me a Coffee: https://buymeacoffee.com/dhooksterm
 - PayPal: https://www.paypal.com/paypalme/dhookster
 - SOL: `6HiqW3jeF3ymxjK5Fcm6dHi46gDuFmeCeSNdW99CfJjp`
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
